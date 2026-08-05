@@ -301,10 +301,7 @@ Through this project, I gained practical experience in:
 - B.Tech – Computer Science & Engineering
 - BS in Data Science and Applications – IIT Madras
 
-LinkedIn: *(Add your LinkedIn URL)*
-
-GitHub: *(Add your GitHub Profile URL)*
-
+LinkedIn: https://www.linkedin.com/in/anmol1132
 ---
 
 ## ⭐ If you found this project useful, consider giving it a star!
